@@ -1,0 +1,16 @@
+{
+    "algorithm": "ef",
+    "scenarios": 5,
+    "seed": 22,
+    "n_workers": 1,
+    "history": [
+        {
+            "iter": 1,
+            "gap": 0.0,
+            "LB": 2021637522323.087,
+            "UB": 2021637522323.087
+        }
+    ],
+    "best_obj": 2021637522323.087,
+    "solve_time_sec": 1974.069102525711
+}
